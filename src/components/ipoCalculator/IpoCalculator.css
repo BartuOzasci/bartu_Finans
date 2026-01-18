@@ -1,0 +1,133 @@
+.ipo-container-section {
+  background-color: #0b1120;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  min-height: 100vh;
+  padding: 80px 20px 60px;
+}
+
+/* Kart Tasarımı */
+.calculator-card {
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.calculator-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(13, 110, 253, 0.3);
+}
+
+.calc-title {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Input Tasarımı */
+.custom-input {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.custom-input:focus {
+  background-color: #0f172a;
+  border-color: #0d6efd;
+  color: #fff;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+}
+
+.custom-input::placeholder {
+  color: #64748b;
+}
+
+label {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+/* Sonuç Kutusu (Lot Hesabı) */
+.result-box {
+  background: rgba(13, 110, 253, 0.1);
+  border: 1px solid rgba(13, 110, 253, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: #fff;
+}
+
+/* Tavan Sonuçları (Liste) */
+.ceiling-results {
+  max-height: 250px;
+  overflow-y: auto;
+  background-color: #0f172a;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.ceiling-row td {
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+.ceiling-row:last-child td {
+  border-bottom: none;
+}
+
+/* Scrollbar Özelleştirme */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #334155;
+  border-radius: 3px;
+}
+
+/* Animasyon */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .ipo-container-section {
+    padding: 70px 15px 50px;
+  }
+
+  .calculator-card {
+    padding: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .calc-title {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .ipo-container-section {
+    padding: 60px 10px 40px;
+  }
+
+  .calculator-card {
+    padding: 1rem;
+  }
+}

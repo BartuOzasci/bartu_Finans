@@ -1,0 +1,88 @@
+.footer-section {
+  background-color: #050911; /* En koyu ton */
+  padding: 80px 20px 30px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-family: "Inter", sans-serif;
+}
+
+/* Footer Linkleri */
+.footer-menu li {
+  margin-bottom: 12px;
+}
+
+.footer-menu a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-menu a:hover {
+  color: #0d6efd;
+  padding-left: 5px; /* Sağa kayma efekti */
+}
+
+/* Sosyal Medya İkonları */
+.social-link {
+  color: #94a3b8;
+  transition: color 0.3s;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+.social-link:hover {
+  color: #fff;
+  background: #0d6efd;
+}
+
+/* Footer Açıklama Metinleri */
+.footer-section .text-muted {
+  color: #a8b4c4 !important;
+}
+
+/* Yasal Uyarı Metni */
+.x-small {
+  opacity: 0.6;
+}
+
+/* Input (Mevcut stillere ek olarak) */
+.newsletter-form .custom-input {
+  background-color: #0f172a;
+  border-color: #1e293b;
+}
+
+.newsletter-form .custom-input:focus {
+  background-color: #0f172a;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 60px 15px 30px 15px;
+  }
+
+  .footer-brand {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-section {
+    padding: 50px 10px 20px 10px;
+  }
+
+  .footer-menu a {
+    font-size: 0.9rem;
+  }
+}

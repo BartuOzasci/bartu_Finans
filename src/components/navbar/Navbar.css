@@ -1,0 +1,129 @@
+/* Navbar Ana Konteyner */
+.custom-navbar {
+  background-color: rgba(15, 23, 42, 0.95); /* Yarı saydam koyu arka plan */
+  backdrop-filter: blur(
+    10px
+  ); /* Arka planı bulanıklaştırır (Buzlu cam efekti) */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 0.8rem 0;
+  transition: all 0.3s ease;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  width: 100%;
+}
+
+.custom-navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Ayarları */
+.navbar-logo {
+  height: 50px; /* Logo yüksekliği */
+  width: auto;
+  object-fit: contain;
+  margin-right: 8px; /* Logo ile yazı arası boşluk */
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-size: 1.5rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Link Butonları (Reset) */
+.btn-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 1rem !important;
+  text-decoration: none;
+}
+
+/* Link Genel Görünümü */
+.nav-link {
+  color: #adb5bd !important; /* Pasif renk (Gri) */
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  text-decoration: none;
+}
+
+/* Hover Efekti */
+.nav-link:hover {
+  color: #fff !important;
+}
+
+/* --- ACTIVE STATE (Parlaklık Efekti) --- */
+.nav-link.active {
+  color: #0d6efd !important; /* Bootstrap Primary Mavi veya Beyaz */
+  text-shadow: 0 0 10px rgba(13, 110, 253, 0.5); /* Hafif neon parlaması */
+  font-weight: 600;
+}
+
+/* Alt Çizgi Animasyonu (Aktif olunca altta çizgi çıkar) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #0d6efd;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link.active::after {
+  width: 80%; /* Aktifken çizgi genişler */
+}
+
+/* Linkler sağa hizalı */
+.navbar-nav {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto !important;
+  list-style: none;
+  padding-left: 0;
+}
+
+.nav-item {
+  list-style: none;
+}
+
+/* Mobil Toggler Ayarı - Hamburger Icon */
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.5rem 0.75rem;
+  background-color: transparent;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none; /* Mavi çerçeveyi kaldır */
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  width: 1.5em;
+  height: 1.5em;
+}
+
+/* Mobilde menü tam genişlik */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    margin-top: 1rem;
+  }
+
+  .navbar-nav {
+    margin-left: 0 !important;
+  }
+}
