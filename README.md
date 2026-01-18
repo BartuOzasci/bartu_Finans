@@ -2,6 +2,10 @@
 
 FinApp, yatırımcılar için modern ve kullanıcı dostu bir finansal analiz platformudur. Gerçek zamanlı piyasa verileri, yatırım ve halka arz hesaplama araçları, portföy grafik analizleri ve canlı döviz kurları ile finansal özgürlüğe ulaşmanıza yardımcı olur.
 
+## FinApp Teknik Özeti
+
+FinApp, React ve Vite tabanlı modern bir finans uygulamasıdır. Gerçek zamanlı döviz ve altın verileri, yatırım ve halka arz hesaplama araçları, portföy grafik analizleri sunar. Grafikler için Chart.js/react-chartjs-2, canlı veriler için ExchangeRate-API ve GoldAPI kullanılır. Tüm bölümler responsive ve kullanıcı dostu olarak tasarlanmıştır.
+
 ## Özellikler
 
 - **Navbar:** Kolay erişim için sabit üst menü.

@@ -252,14 +252,14 @@ const InvestmentCalculator = () => {
                     ₺<CountUp end={result.total} />
                   </div>
 
-                  <div className="row justify-content-center g-3">
+                  <div className="row justify-content-center g-2 g-md-3">
                     {/* Alt Detay: Yatırdığı Para */}
                     <div className="col-6 col-md-5">
-                      <div className="p-3 detail-box">
-                        <small className="d-block text-muted mb-1">
+                      <div className="p-2 p-md-3 detail-box">
+                        <small className="d-block text-muted mb-1 detail-label">
                           Toplam Yatırdığınız
                         </small>
-                        <span className="fw-bold text-white">
+                        <span className="fw-bold text-white detail-value">
                           ₺{result.invested.toLocaleString("tr-TR")}
                         </span>
                       </div>
@@ -267,11 +267,11 @@ const InvestmentCalculator = () => {
 
                     {/* Alt Detay: Kar */}
                     <div className="col-6 col-md-5">
-                      <div className="p-3 detail-box">
-                        <small className="d-block text-muted mb-1">
+                      <div className="p-2 p-md-3 detail-box">
+                        <small className="d-block text-muted mb-1 detail-label">
                           Toplam Yatırım Getirisi
                         </small>
-                        <span className="fw-bold text-success">
+                        <span className="fw-bold text-success detail-value">
                           +₺{result.profit.toLocaleString("tr-TR")}
                         </span>
                       </div>

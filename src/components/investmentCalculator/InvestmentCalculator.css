@@ -78,6 +78,17 @@
   background: #0f172a;
   border-radius: 10px;
   border: 1px solid #334155;
+  text-align: center;
+}
+
+.detail-label {
+  font-size: 0.7rem;
+  line-height: 1.2;
+}
+
+.detail-value {
+  font-size: 0.95rem;
+  display: block;
 }
 
 /* Form Select (Dropdown) Özelleştirme */
@@ -117,6 +128,14 @@
     width: 60px;
     height: 60px;
   }
+
+  .detail-label {
+    font-size: 0.65rem;
+  }
+
+  .detail-value {
+    font-size: 0.85rem;
+  }
 }
 
 @media (max-width: 576px) {
@@ -126,5 +145,17 @@
 
   .inv-card {
     padding: 1rem;
+  }
+
+  .detail-label {
+    font-size: 0.6rem;
+  }
+
+  .detail-value {
+    font-size: 0.8rem;
+  }
+
+  .detail-box {
+    border-radius: 8px;
   }
 }

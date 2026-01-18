@@ -33,6 +33,11 @@ body {
   letter-spacing: -0.5px; /* Rakamları biraz daha sıkı tutar */
 }
 
+/* Text Muted Override - Daha Açık Gri */
+.text-muted {
+  color: #94a3b8 !important;
+}
+
 /* Bootstrap Scrollbar Özelleştirme (Opsiyonel ama şık durur) */
 ::-webkit-scrollbar {
   width: 8px;
